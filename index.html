@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Метрика — Кампания</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <div class="brand-mark">М</div>
+        <div>
+          <div class="brand-title">Метрика</div>
+          <div class="brand-subtitle">медийная реклама</div>
+        </div>
+      </div>
+      <nav class="sidebar__nav">
+        <a class="nav-item" href="#">Кампания</a>
+        <a class="nav-item" href="#">Пиксели</a>
+        <a class="nav-item" href="#">Параметры</a>
+        <div class="nav-group">
+          <div class="nav-group__title">Отчеты</div>
+          <a class="nav-item" href="#">Дни</a>
+          <a class="nav-item" href="#">Площадки</a>
+          <a class="nav-item" href="#">Размещения</a>
+          <a class="nav-item" href="#">Видеореклама</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-group__title">Аудитория</div>
+          <a class="nav-item" href="#">География</a>
+          <a class="nav-item" href="#">Пол</a>
+          <a class="nav-item" href="#">Возраст</a>
+          <a class="nav-item" href="#">Интересы</a>
+          <a class="nav-item" href="#">Устройства</a>
+        </div>
+      </nav>
+      <button class="sidebar__help" type="button">?</button>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <button class="icon-button" type="button" aria-label="Меню">
+          <span class="icon">☰</span>
+        </button>
+        <nav class="topbar__nav">
+          <a href="#">Кампании</a>
+          <a href="#">Рекламодатели</a>
+          <a href="#">Документация</a>
+        </nav>
+        <div class="topbar__actions">
+          <button class="chip" type="button">Настройка аккаунта</button>
+          <button class="icon-button" type="button" aria-label="Уведомления">🔔</button>
+          <div class="profile">
+            <div class="profile__avatar">ГБ</div>
+            <span>Галина Блонская</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero__breadcrumbs">Все рекламные кампании</div>
+        <div class="hero__title-row">
+          <h1>METRO_щедрые_март</h1>
+          <span class="pill pill--success">Активна</span>
+          <span class="pill pill--info">Полный</span>
+          <button class="icon-button" type="button" aria-label="Действия">⋯</button>
+        </div>
+        <div class="hero__meta">
+          <div class="meta-card">
+            <div class="meta-card__label">Завершена</div>
+            <div class="meta-card__value">13 — 30 мар. 2025, 18 дней</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-card__label">ID</div>
+            <div class="meta-card__value">73071</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-card__label">Дата создания</div>
+            <div class="meta-card__value">12 мар. 2025</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-card__label">Владелец</div>
+            <div class="meta-card__value">bbdo-media</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-card__label">Рекламодатель</div>
+            <div class="meta-card__value">METRO CC</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-card__label">Ключевая цель</div>
+            <button class="link-button" type="button">Выбрана ключевая цель</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary">
+        <div class="summary__header">
+          <h2>Сводка и выполнение плана за период</h2>
+          <div class="summary__filters">
+            <div class="segmented">
+              <button class="segmented__item segmented__item--active" type="button">Все время активности</button>
+              <button class="segmented__item" type="button">Сегодня</button>
+              <button class="segmented__item" type="button">Неделя</button>
+              <button class="segmented__item" type="button">Месяц</button>
+            </div>
+            <button class="chip" type="button">13 мар. — 18 окт. 2025</button>
+          </div>
+        </div>
+
+        <div class="summary__grid">
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>Показы</span>
+              <span class="trend trend--down">22,72%</span>
+            </div>
+            <div class="stat-card__value">22 210 419</div>
+            <div class="sparkline sparkline--red"></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>Клики</span>
+              <span class="trend trend--down">31,74%</span>
+            </div>
+            <div class="stat-card__value">124 130</div>
+            <div class="sparkline sparkline--red"></div>
+          </article>
+
+          <article class="stat-card stat-card--tall">
+            <div class="stat-card__header">
+              <span>Стоимость конверсии</span>
+              <button class="icon-button" type="button" aria-label="Фильтр">⛭</button>
+            </div>
+            <div class="table">
+              <div class="table__row table__row--header">
+                <span>Размещение</span>
+                <span>Цена</span>
+              </div>
+              <div class="table__row">
+                <span>astra_2730</span>
+                <span>10,46 ₽</span>
+              </div>
+              <div class="table__row">
+                <span>Astra_regular_2730</span>
+                <span>20,99 ₽</span>
+              </div>
+              <div class="table__row">
+                <span>Mediadesk_2730</span>
+                <span>—</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>CPM</span>
+              <span class="trend trend--up">91,93%</span>
+            </div>
+            <div class="stat-card__value">229,82 ₽</div>
+            <div class="sparkline sparkline--green"></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>CPC</span>
+              <span class="trend trend--up">63,26%</span>
+            </div>
+            <div class="stat-card__value">41,12 ₽</div>
+            <div class="sparkline sparkline--green"></div>
+          </article>
+
+          <article class="stat-card stat-card--tall">
+            <div class="stat-card__header">
+              <span>Конверсия</span>
+              <button class="icon-button" type="button" aria-label="Фильтр">⛭</button>
+            </div>
+            <div class="table">
+              <div class="table__row table__row--header">
+                <span>Размещение</span>
+                <span>Доля</span>
+              </div>
+              <div class="table__row">
+                <span>astra_2730</span>
+                <span>2,87%</span>
+              </div>
+              <div class="table__row">
+                <span>Astra_regular_2730</span>
+                <span>1,43%</span>
+              </div>
+              <div class="table__row">
+                <span>Mediadesk_2730</span>
+                <span>—</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>Кол-во конверсий</span>
+              <span class="trend trend--up">+12%</span>
+            </div>
+            <div class="stat-card__value">92 857</div>
+            <div class="sparkline sparkline--blue"></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span>Стоимость конверсии</span>
+              <span class="trend trend--neutral">0%</span>
+            </div>
+            <div class="stat-card__value">54,97 ₽</div>
+            <div class="sparkline sparkline--blue"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
